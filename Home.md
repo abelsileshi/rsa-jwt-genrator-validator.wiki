@@ -7,6 +7,6 @@ To get started with the application, follow these steps:
 * Follow the step in Readme to generate certificate
 * Build the project using Maven.
 * Run the application.
-Usage
+# Usage
 The application generates a JWT token using an existing private key and RS256 algorithm. The token is generated using the following claims: issuer, subject and user. The token is signed using the private key and the RS256 algorithm.
 The application also provides a method to validate the JWT token. The method takes the token as input and prints out the details if the token is valid.
